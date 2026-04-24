@@ -1,0 +1,13 @@
+```
+# Output directories
+output_test/
+output_small_test/
+
+# PDF test files (if they are temporary/generated)
+*.pdf
+
+# Generated documents
+*.csv
+*.docx
+*.xlsx
+```
